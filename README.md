@@ -40,8 +40,6 @@ The source code of these projects is private (company and client work), so each 
 
 <img src="https://streak-stats.demolab.com/?user=eliforte&theme=radical" alt="Contribution streak" />
 
-<img src="https://raw.githubusercontent.com/eliforte/eliforte/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
-
 ### Contact
 
 <a href="mailto:eliasforte.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
