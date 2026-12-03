@@ -1,6 +1,6 @@
 ## Hi, I'm Elias Forte 👋
 
-**Software Engineer** based in Fortaleza, Brazil, with 5+ years building scalable web applications and AI-powered SaaS platforms for the digital marketing, legal, education and healthcare sectors.
+** Senior Software Engineer** based in Fortaleza, Brazil, with 5+ years building scalable web applications and AI-powered SaaS platforms for the digital marketing, legal, education and healthcare sectors.
 
 I work across the whole stack with Node.js, TypeScript, NestJS, React and Next.js, and lately most of my work sits where product meets AI: autonomous agents, RAG with vector databases, and LLM features that turn raw data into decisions. Today I lead engineering at **AdDash**, a paid media management SaaS, owning everything from architecture to production releases.
 
